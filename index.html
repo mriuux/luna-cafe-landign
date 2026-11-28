@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Luna Café: café artesanal, bebidas y postres para disfrutar cada momento.">
+  <title>Luna Café | Un momento para ti</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header" id="inicio">
+    <a class="logo" href="#inicio" aria-label="Luna Café, inicio">☾ Luna Café</a>
+    <nav class="navigation" aria-label="Navegación principal">
+      <a href="#menu">Menú</a>
+      <a href="#nosotros">Nosotros</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">CAFÉ ARTESANAL · MOMENTOS ESPECIALES</p>
+        <h1>Un café, un momento <span>para ti.</span></h1>
+        <p>Descubre bebidas preparadas con cariño, postres deliciosos y un espacio para hacer una pausa en tu día.</p>
+        <a class="button" href="#menu">Descubre nuestro menú</a>
+        <form class="signup" action="#" method="get">
+          <label for="email">Recibe novedades y promociones</label>
+          <div class="signup-row">
+            <input id="email" name="email" type="email" placeholder="Tu correo electrónico" required>
+            <button type="submit">Suscribirme</button>
+          </div>
+        </form>
+      </div>
+      <div class="hero-image" role="img" aria-label="Café servido en una taza sobre una mesa acogedora"></div>
+    </section>
+
+
+    <section class="menu section" id="menu">
+      <div class="section-heading">
+        <p class="eyebrow">HECHO PARA DISFRUTAR</p>
+        <h2>Nuestros favoritos</h2>
+        <p>Pequeños antojos y bebidas que hacen más bonito tu día.</p>
+      </div>
+      <div class="products">
+        <article class="product-card">
+          <div class="product-image coffee-image" role="img" aria-label="Taza de café espresso"></div>
+          <div class="product-info"><h3>Café clásico</h3><p>Espresso y café americano recién preparados.</p></div>
+        </article>
+        <article class="product-card">
+          <div class="product-image latte-image" role="img" aria-label="Latte frío"></div>
+          <div class="product-info"><h3>Bebidas especiales</h3><p>Latte, capuchino y bebidas frías.</p></div>
+        </article>
+        <article class="product-card">
+          <div class="product-image pastry-image" role="img" aria-label="Pan dulce y croissant"></div>
+          <div class="product-info"><h3>Pan & postres</h3><p>Un toque dulce para acompañar tu bebida favorita.</p></div>
+        </article>
+      </div>
+    </section>
+
+
+    <section class="about section" id="nosotros">
+      <div class="about-image" role="img" aria-label="Interior cálido de una cafetería"></div>
+      <div class="about-content">
+        <p class="eyebrow">NUESTRO ESPACIO</p>
+        <h2>Más que café, momentos para compartir.</h2>
+        <p>En Luna Café creemos que los pequeños momentos merecen disfrutarse. Creamos un espacio cálido donde puedes conversar, estudiar, relajarte o simplemente disfrutar de tu bebida favorita.</p>
+        <a class="text-link" href="#contacto">Ven a conocernos →</a>
+      </div>
+    </section>
+
+
+    <section class="contact section" id="contacto">
+      <p class="eyebrow">NOS ENCANTARÍA VERTE</p>
+      <h2>Tu próxima pausa comienza aquí.</h2>
+      <p>Encuéntranos en redes sociales y mantente al tanto de nuestras novedades.</p>
+      <a class="button button-light" href="mailto:hola@lunacafe.example">Contáctanos</a>
+    </section>
+  </main>
+
+
+  <footer class="footer">
+    <a class="logo logo-footer" href="#inicio">☾ Luna Café</a>
+    <p>Café, calma y buenos momentos.</p>
+    <div class="footer-links"><a href="#menu">Menú</a><a href="#nosotros">Nosotros</a><a href="#contacto">Contacto</a></div>
+    <p class="copyright">© 2026 Luna Café · Proyecto académico de Desarrollo Web</p>
+  </footer>
+</body>
+</html>
